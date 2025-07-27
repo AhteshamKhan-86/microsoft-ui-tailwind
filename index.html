@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flex items-center p-4 justify-between md:pl-15 md:pr-15 sticky top-0 bg-white w-full shadow-2xl">
+      <div class="flex justify-center items-center space-x-2 md:order-2">
+        <div class="space-y-1 mt-2 ml-1 p-1 hover:cursor-pointer hover:bg-slate-200 w-fit rounded-full md:hidden">
+          <div class="bg-black h-0.5 w-6"></div>
+          <div class="bg-black h-0.5 w-6"></div>
+          <div class="bg-black h-0.5 w-6"></div>
+        </div>
+        <div class="search my-1 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-2 lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></div>
+      </div>
+      <div class="logo md:order-1 flex space-x-6 ">
+        <div class="w-30"><img src="logo.png" alt=""></div>
+        <div class="features">
+          <div class="fitems md:flex absolute text-sm translate-x-[40rem] space-x-2 md:translate-x-0 mt-2.5 ">
+            <div class="hover:underline hover:cursor-pointer">Microsoft 365</div>
+            <div class="hover:underline hover:cursor-pointer">Teams</div>
+            <div class="hover:underline hover:cursor-pointer">Copilot</div>
+            <div class="hover:underline hover:cursor-pointer">Windows</div>
+            <div class="hover:underline hover:cursor-pointer">Surface</div>
+            <div class="hover:underline hover:cursor-pointer">Xbox</div>
+            <div class="hover:underline hover:cursor-pointer">Support</div>
+          </div>
+        </div>
+      </div>
+      <div class="flex order-3 items-center gap-x-5">
+        <div class="search my-1 hidden md:block hover:cursor-pointer hover:underline ">All Microsoft  </div>
+        <div class="search my-1 hidden md:block hover:cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-2 lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></div>
+        <div class="cart hover:cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart-icon lucide-shopping-cart"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div>
+        <div class="account order-3 hover:cursor-pointer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-plus-icon lucide-user-round-plus"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="M19 16v6"/><path d="M22 19h-6"/></svg></div>
+      </div>
+    </div>
+    <div class="flex flex-col-reverse md:flex-row cursor-pointer">
+      <div class="md:h-[80vh] md:w-1/2 w-fit  bg-[#e9f2fb] h-60 p-10 bg-opacity-100 overflow-x-auto">
+          <h1 class="text-3xl font-medium my-2 md:my-5">Meet Surface Pro</h1>
+          <p>This laptop's unrivalled flexibility and AI features like Live Captions and Cocreator, enable you to do more than you ever imagined. </p>
+          <button class="font-bold p-2 cursor-pointer hover:bg-blue-800 bg-blue-700 text-white rounded-sm my-2 md:my-9">Learn more</button>
+      </div>
+      <div class="img cursor-pointer md:w-fit ">
+        <img class="md:h-[80vh] object-cover" width="100%" height="100%" src="laptop.avif" alt="">
+      </div>
+    </div>
+    </div>
+    <div class="last md:flex md:space-x-40 justify-center md:m-20 md:ml-10 ml-5 mt-10 ">
+      <div class="underline text-blue-600 font-bold flex md:flex-col flex-row cursor cursor-pointer"><img src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Microsoft-365?wid=40&amp;hei=40" data-automation-test-id="LinkListItemGlobalImgLazyLoad0-link-list-uid36b3" loading="lazy" width="40" height="40" alt="" class="md:ml-20 img-fluid flex-shrink-0 mb-2 " data-bi-cn="Choose your Microsoft 365" data-bi-ecn="Choose your Microsoft 365" data-bi-bhvr="0" data-bi-ct="CTA" data-bi-pa="Body" data-bi-compnm="Link List">Choose your Microsoft 365 </div>
+      <div class="underline text-blue-600 font-bold flex md:flex-col flex-row cursor cursor-pointer"><img src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Xbox-Games-Consoles?wid=40&amp;hei=40" data-automation-test-id="LinkListItemGlobalImgLazyLoad1-link-list-uid36b3" loading="lazy" width="40" height="40" alt="" class="md:ml-4 img-fluid flex-shrink-0 mb-2" data-bi-cn="Shop Xbox" data-bi-ecn="Shop Xbox" data-bi-bhvr="0" data-bi-ct="CTA" data-bi-pa="Body" data-bi-compnm="Link List">Shop Xbox </div>
+      <div class="underline text-blue-600 font-bold flex md:flex-col flex-row cursor cursor-pointer"><img src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Microsoft-365?wid=40&amp;hei=40" data-automation-test-id="LinkListItemGlobalImgLazyLoad2-link-list-uid36b3" loading="lazy" width="40" height="40" alt="" class="md:ml-10 img-fluid flex-shrink-0 mb-2" data-bi-cn="Get Windows 11" data-bi-ecn="Get Windows 11" data-bi-bhvr="0" data-bi-ct="CTA" data-bi-pa="Body" data-bi-compnm="Link List">Get Windows 11 </div>
+      <div class="underline text-blue-600 font-bold flex md:flex-col flex-row cursor cursor-pointer"><img src="https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Link-List-Icons-Surface-Devices?wid=40&amp;hei=40" data-automation-test-id="LinkListItemGlobalImgLazyLoad3-link-list-uid36b3" loading="lazy" width="40" height="40" alt="" class="md:ml-20 img-fluid flex-shrink-0 mb-2" data-bi-cn="Explore Surface devices" data-bi-ecn="Explore Surface devices" data-bi-bhvr="0" data-bi-ct="CTA" data-bi-pa="Body" data-bi-compnm="Link List">Explore Surface devices </div>
+    </div>
+  </body>
+</html> 
